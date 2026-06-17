@@ -1,0 +1,15 @@
+# One block per agent. Create three Remote Agents on app.band.ai,
+# copy each agent's UUID and API key here. The block name (scout,
+# copywriter, compliance) is what you pass to run_agent.py.
+
+scout:
+  agent_id: "<scout-agent-uuid>"
+  api_key: "<scout-api-key>"
+
+copywriter:
+  agent_id: "<copywriter-agent-uuid>"
+  api_key: "<copywriter-api-key>"
+
+compliance:
+  agent_id: "<compliance-agent-uuid>"
+  api_key: "<compliance-api-key>"
