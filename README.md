@@ -25,11 +25,11 @@ and auditable — not hidden inside function calls.
 
 ```mermaid
 flowchart TD
-    H["Human<br/>company + persona + product"] -->|@mention| S["Scout<br/>research + pick angle"]
-    S -->|@mention: brief| C["Copywriter<br/>3 email variants"]
-    C -->|@mention: review| R["Compliance<br/>CAN-SPAM + spam + honesty"]
-    R -->|REJECTED: specific fixes| C
-    R -->|APPROVED: final packet| F["Human final approval<br/>+ compliance report + log"]
+    H["Human: company, persona, product"] -->|mention| S["Scout: research and pick angle"]
+    S -->|brief| C["Copywriter: 3 email variants"]
+    C -->|review| R["Compliance: CAN-SPAM, spam, honesty"]
+    R -->|REJECTED with fixes| C
+    R -->|APPROVED| F["Human final approval, report, log"]
 ```
 
 All coordination happens **through Band**. Each agent runs as its own process,
