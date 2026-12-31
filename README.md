@@ -8,6 +8,10 @@ ships that would damage sender reputation or break email law.
 
 Built for the Band of Agents Hackathon (June 2026).
 
+**Live demo:** [step through a real run](https://outreachos-e9mgyjq68ymhz3ubddqxtz.streamlit.app/).
+It replays the run described below. The demo sits on free hosting, so press the
+wake-up button if it is asleep.
+
 ## What makes it different
 
 Most "AI email generators" are a single linear prompt chain: input goes in,
@@ -120,6 +124,17 @@ next steps, not current features:
   packet outside the Band web UI.
 - **Configurable compliance rulesets** per jurisdiction (GDPR/PECR alongside
   CAN-SPAM).
+
+## Work with me
+
+I build outreach and lead systems like this one for businesses: cold email
+pipelines with a compliance check before anything is sent, lead qualification,
+WhatsApp follow-up, and the reporting around them.
+
+If your outreach is hurting your sender reputation, or your team is buried in
+leads that never answer, write to me at
+[chincholkar.shivraj1@gmail.com](mailto:chincholkar.shivraj1@gmail.com). More of
+my work is on my [GitHub profile](https://github.com/digitalshivraj).
 
 ## License
 
